@@ -1,0 +1,58 @@
+{
+  "name": "@anthropic-stripe/core",
+  "version": "0.0.1",
+  "description": "The complete Stripe integration toolkit - Core SDK",
+  "author": "Stripe Kit Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/stripe-kit.git",
+    "directory": "packages/core"
+  },
+  "keywords": [
+    "stripe",
+    "payments",
+    "subscriptions",
+    "billing",
+    "checkout",
+    "webhooks",
+    "saas",
+    "sdk"
+  ],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@anthropic-stripe/types": "workspace:*"
+  },
+  "devDependencies": {
+    "stripe": "^17.4.0",
+    "typescript": "^5.7.2",
+    "tsup": "^8.3.5",
+    "rimraf": "^6.0.1",
+    "vitest": "^2.1.8"
+  },
+  "peerDependencies": {
+    "stripe": ">=14.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

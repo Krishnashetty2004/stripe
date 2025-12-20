@@ -1,0 +1,53 @@
+{
+  "name": "@anthropic-stripe/express",
+  "version": "0.0.1",
+  "description": "Express middleware for Stripe Kit",
+  "author": "Stripe Kit Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/stripe-kit.git",
+    "directory": "packages/express"
+  },
+  "keywords": ["stripe", "express", "payments", "webhooks", "middleware"],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@anthropic-stripe/core": "workspace:*",
+    "@anthropic-stripe/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "express": "^5.0.0",
+    "stripe": "^17.4.0",
+    "typescript": "^5.7.2",
+    "tsup": "^8.3.5",
+    "rimraf": "^6.0.1",
+    "vitest": "^2.1.8"
+  },
+  "peerDependencies": {
+    "express": ">=4.0.0",
+    "stripe": ">=14.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

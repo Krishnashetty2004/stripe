@@ -1,0 +1,66 @@
+{
+  "name": "@anthropic-stripe/next",
+  "version": "0.0.1",
+  "description": "Next.js adapter for Stripe Kit",
+  "author": "Stripe Kit Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/anthropics/stripe-kit.git",
+    "directory": "packages/next"
+  },
+  "keywords": ["stripe", "nextjs", "payments", "webhooks"],
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./app": {
+      "types": "./dist/app-router/index.d.ts",
+      "import": "./dist/app-router/index.js",
+      "require": "./dist/app-router/index.cjs"
+    },
+    "./pages": {
+      "types": "./dist/pages-router/index.d.ts",
+      "import": "./dist/pages-router/index.js",
+      "require": "./dist/pages-router/index.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup && tsc --emitDeclarationOnly --declaration --declarationMap --outDir dist",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "clean": "rimraf dist"
+  },
+  "dependencies": {
+    "@anthropic-stripe/core": "workspace:*",
+    "@anthropic-stripe/types": "workspace:*"
+  },
+  "devDependencies": {
+    "next": "^15.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "stripe": "^17.4.0",
+    "typescript": "^5.7.2",
+    "tsup": "^8.3.5",
+    "rimraf": "^6.0.1",
+    "vitest": "^2.1.8",
+    "@types/react": "^19.0.0"
+  },
+  "peerDependencies": {
+    "next": ">=13.0.0",
+    "react": ">=18.0.0",
+    "stripe": ">=14.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

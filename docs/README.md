@@ -1,0 +1,33 @@
+# Stripe Kit Documentation
+
+Welcome to Stripe Kit - the complete Stripe integration toolkit for modern applications.
+
+## Quick Links
+
+- [Getting Started](./getting-started.md)
+- [Core SDK](./core/installation.md)
+- [Framework Guides](./frameworks/)
+- [API Reference](./api/reference.md)
+
+## Packages
+
+| Package | Description | Docs |
+|---------|-------------|------|
+| `@anthropic-stripe/core` | Core SDK | [View](./core/installation.md) |
+| `@anthropic-stripe/next` | Next.js adapter | [View](./frameworks/nextjs.md) |
+| `@anthropic-stripe/express` | Express middleware | [View](./frameworks/express.md) |
+| `@anthropic-stripe/react` | React components | [View](./frameworks/react.md) |
+| `create-stripe-app` | CLI scaffolder | [View](./getting-started.md) |
+
+## Features
+
+- **Type-safe** - Full TypeScript support
+- **Simple API** - Intuitive methods that hide Stripe complexity
+- **Subscriptions** - Create, update, pause, cancel with one line
+- **Checkout** - Sessions, Payment Intents, Payment Links
+- **Webhooks** - Type-safe handlers with automatic verification
+- **Customers** - Full CRUD with search
+- **Usage Billing** - Meters and usage records
+- **Connect** - Marketplace payments and payouts
+- **Invoicing** - Create, send, finalize invoices
+- **Portal** - Customer billing portal
