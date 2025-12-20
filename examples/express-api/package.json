@@ -13,7 +13,7 @@
     "@plutaslab/stripe-kit": "workspace:*",
     "@plutaslab/stripe-kit-express": "workspace:*",
     "cors": "^2.8.5",
-    "dotenv": "^16.4.0",
+    "dotenv": "^17.2.3",
     "express": "^4.21.0",
     "stripe": "^17.4.0"
   },
