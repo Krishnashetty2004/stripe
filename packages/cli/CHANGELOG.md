@@ -1,5 +1,11 @@
 # create-stripe-kit
 
+## 0.1.1
+
+### Patch Changes
+
+- Fix template dependency versions to use ^0.1.0
+
 ## 0.1.0
 
 ### Minor Changes
