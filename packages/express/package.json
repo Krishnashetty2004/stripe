@@ -9,13 +9,7 @@
     "url": "https://github.com/plutaslab/stripe-kit.git",
     "directory": "packages/express"
   },
-  "keywords": [
-    "stripe",
-    "express",
-    "payments",
-    "webhooks",
-    "middleware"
-  ],
+  "keywords": ["stripe", "express", "payments", "webhooks", "middleware"],
   "type": "module",
   "exports": {
     ".": {
@@ -27,9 +21,7 @@
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": [
-    "dist"
-  ],
+  "files": ["dist"],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",

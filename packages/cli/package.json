@@ -9,21 +9,12 @@
     "url": "https://github.com/plutaslab/stripe-kit.git",
     "directory": "packages/cli"
   },
-  "keywords": [
-    "stripe",
-    "cli",
-    "scaffold",
-    "generator",
-    "create-app"
-  ],
+  "keywords": ["stripe", "cli", "scaffold", "generator", "create-app"],
   "type": "module",
   "bin": {
     "create-stripe-kit": "./dist/index.js"
   },
-  "files": [
-    "dist",
-    "templates"
-  ],
+  "files": ["dist", "templates"],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",

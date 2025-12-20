@@ -9,14 +9,7 @@
     "url": "https://github.com/plutaslab/stripe-kit.git",
     "directory": "packages/react"
   },
-  "keywords": [
-    "stripe",
-    "react",
-    "hooks",
-    "components",
-    "payments",
-    "checkout"
-  ],
+  "keywords": ["stripe", "react", "hooks", "components", "payments", "checkout"],
   "type": "module",
   "exports": {
     ".": {
@@ -28,9 +21,7 @@
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": [
-    "dist"
-  ],
+  "files": ["dist"],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",

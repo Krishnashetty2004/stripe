@@ -9,11 +9,7 @@
     "url": "https://github.com/plutaslab/stripe-kit.git",
     "directory": "packages/types"
   },
-  "keywords": [
-    "stripe",
-    "types",
-    "typescript"
-  ],
+  "keywords": ["stripe", "types", "typescript"],
   "type": "module",
   "exports": {
     ".": {
@@ -25,9 +21,7 @@
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": [
-    "dist"
-  ],
+  "files": ["dist"],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
