@@ -2,8 +2,11 @@
 
 The complete Stripe integration toolkit for modern applications.
 
-[![npm version](https://badge.fury.io/js/@plutaslab%2Fstripe-kit.svg)](https://www.npmjs.com/package/@plutaslab/stripe-kit)
+[![npm version](https://img.shields.io/npm/v/@plutaslab/stripe-kit.svg)](https://www.npmjs.com/package/@plutaslab/stripe-kit)
+[![npm downloads](https://img.shields.io/npm/dm/@plutaslab/stripe-kit.svg)](https://www.npmjs.com/package/@plutaslab/stripe-kit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue.svg)](https://www.typescriptlang.org/)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Krishnashetty2004/stripe/pulls)
 
 ## Features
 
