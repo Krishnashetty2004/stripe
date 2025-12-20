@@ -1,5 +1,12 @@
 # @plutaslabs/stripe-kit-next
 
+## 0.1.1
+
+### Patch Changes
+
+- Updated dependencies [035d3e5]
+  - @plutaslab/stripe-kit@0.1.1
+
 ## 0.1.0
 
 ### Minor Changes

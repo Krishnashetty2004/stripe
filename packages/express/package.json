@@ -1,6 +1,6 @@
 {
   "name": "@plutaslab/stripe-kit-express",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Express middleware for Stripe Kit",
   "author": "Plutas Labs",
   "license": "MIT",
