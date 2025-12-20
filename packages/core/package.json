@@ -1,6 +1,6 @@
 {
   "name": "@plutaslab/stripe-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "The complete Stripe integration toolkit - Core SDK",
   "author": "Plutas Labs",
   "license": "MIT",

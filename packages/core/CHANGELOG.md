@@ -1,5 +1,15 @@
 # @plutaslabs/stripe-kit
 
+## 0.1.1
+
+### Patch Changes
+
+- 035d3e5: Critical bug fixes:
+
+  - Fixed idempotency key hash algorithm (djb2) - was using incorrect bitwise operation
+  - Added config validation call in StripeKit constructor
+  - Fixed CI workflow pnpm version conflict
+
 ## 0.1.0
 
 ### Minor Changes
