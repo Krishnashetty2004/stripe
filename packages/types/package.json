@@ -1,12 +1,12 @@
 {
-  "name": "@plutaslabs/stripe-kit-types",
+  "name": "@plutaslab/stripe-kit-types",
   "version": "0.1.0",
   "description": "TypeScript types for Stripe Kit",
   "author": "Plutas Labs",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/plutaslabs/stripe-kit.git",
+    "url": "https://github.com/plutaslab/stripe-kit.git",
     "directory": "packages/types"
   },
   "keywords": [

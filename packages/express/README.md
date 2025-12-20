@@ -1,19 +1,19 @@
-# @plutaslabs/stripe-kit-express
+# @plutaslab/stripe-kit-express
 
 Express middleware for Stripe Kit - seamless Stripe integration for Express applications.
 
 ## Installation
 
 ```bash
-npm install @plutaslabs/stripe-kit-express @plutaslabs/stripe-kit stripe
+npm install @plutaslab/stripe-kit-express @plutaslab/stripe-kit stripe
 ```
 
 ## Quick Start
 
 ```typescript
 import express from 'express'
-import { StripeKit } from '@plutaslabs/stripe-kit'
-import { createWebhookMiddleware, rawBodyMiddleware } from '@plutaslabs/stripe-kit-express'
+import { StripeKit } from '@plutaslab/stripe-kit'
+import { createWebhookMiddleware, rawBodyMiddleware } from '@plutaslab/stripe-kit-express'
 
 const app = express()
 const stripe = new StripeKit({

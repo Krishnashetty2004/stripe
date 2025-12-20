@@ -13,10 +13,10 @@ Welcome to Stripe Kit - the complete Stripe integration toolkit for modern appli
 
 | Package | Description | Docs |
 |---------|-------------|------|
-| `@plutaslabs/stripe-kit` | Core SDK | [View](./core/installation.md) |
-| `@plutaslabs/stripe-kit-next` | Next.js adapter | [View](./frameworks/nextjs.md) |
-| `@plutaslabs/stripe-kit-express` | Express middleware | [View](./frameworks/express.md) |
-| `@plutaslabs/stripe-kit-react` | React components | [View](./frameworks/react.md) |
+| `@plutaslab/stripe-kit` | Core SDK | [View](./core/installation.md) |
+| `@plutaslab/stripe-kit-next` | Next.js adapter | [View](./frameworks/nextjs.md) |
+| `@plutaslab/stripe-kit-express` | Express middleware | [View](./frameworks/express.md) |
+| `@plutaslab/stripe-kit-react` | React components | [View](./frameworks/react.md) |
 | `create-stripe-kit` | CLI scaffolder | [View](./getting-started.md) |
 
 ## Features

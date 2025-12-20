@@ -21,27 +21,27 @@ This will:
 ### 1. Install packages
 
 ```bash
-npm install @plutaslabs/stripe-kit stripe
+npm install @plutaslab/stripe-kit stripe
 ```
 
 For framework-specific adapters:
 
 ```bash
 # Next.js
-npm install @plutaslabs/stripe-kit-next
+npm install @plutaslab/stripe-kit-next
 
 # Express
-npm install @plutaslabs/stripe-kit-express
+npm install @plutaslab/stripe-kit-express
 
 # React components
-npm install @plutaslabs/stripe-kit-react
+npm install @plutaslab/stripe-kit-react
 ```
 
 ### 2. Initialize Stripe Kit
 
 ```typescript
 // lib/stripe.ts
-import { StripeKit } from '@plutaslabs/stripe-kit'
+import { StripeKit } from '@plutaslab/stripe-kit'
 
 export const stripe = new StripeKit({
   secretKey: process.env.STRIPE_SECRET_KEY!,

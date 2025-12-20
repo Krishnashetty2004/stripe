@@ -2,7 +2,7 @@
 export { StripeKit } from './stripe-kit.js'
 
 // Re-export types
-export type * from '@plutaslabs/stripe-kit-types'
+export type * from '@plutaslab/stripe-kit-types'
 
 // Export services for advanced usage
 export * from './services/index.js'

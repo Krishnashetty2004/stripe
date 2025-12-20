@@ -1,4 +1,4 @@
-import type { StripeKitConfig, StripeKitContext } from '@plutaslabs/stripe-kit-types'
+import type { StripeKitConfig, StripeKitContext } from '@plutaslab/stripe-kit-types'
 import Stripe from 'stripe'
 import { CheckoutService } from './services/checkout.js'
 import { ConnectService } from './services/connect.js'
@@ -59,7 +59,7 @@ export class StripeKit {
       appInfo: this.config.appInfo ?? {
         name: 'stripe-kit',
         version: '0.0.1',
-        url: 'https://github.com/plutaslabs/stripe-kit',
+        url: 'https://github.com/plutaslab/stripe-kit',
       },
     })
 

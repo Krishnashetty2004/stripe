@@ -4,7 +4,7 @@ import type {
   InvoiceItem,
   InvoiceItemOptions,
   StripeKitContext,
-} from '@plutaslabs/stripe-kit-types'
+} from '@plutaslab/stripe-kit-types'
 import type Stripe from 'stripe'
 import { handleStripeError } from '../errors.js'
 import type { Logger } from '../utils/logger.js'

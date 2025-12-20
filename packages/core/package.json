@@ -1,12 +1,12 @@
 {
-  "name": "@plutaslabs/stripe-kit",
+  "name": "@plutaslab/stripe-kit",
   "version": "0.1.0",
   "description": "The complete Stripe integration toolkit - Core SDK",
   "author": "Plutas Labs",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/plutaslabs/stripe-kit.git",
+    "url": "https://github.com/plutaslab/stripe-kit.git",
     "directory": "packages/core"
   },
   "keywords": [
@@ -42,7 +42,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@plutaslabs/stripe-kit-types": "workspace:*"
+    "@plutaslab/stripe-kit-types": "workspace:*"
   },
   "devDependencies": {
     "stripe": "^17.4.0",

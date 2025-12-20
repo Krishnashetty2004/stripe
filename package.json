@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/plutaslabs/stripe-kit.git"
+    "url": "https://github.com/plutaslab/stripe-kit.git"
   },
   "keywords": ["stripe", "payments", "subscriptions", "billing", "checkout", "webhooks", "saas"],
   "engines": {

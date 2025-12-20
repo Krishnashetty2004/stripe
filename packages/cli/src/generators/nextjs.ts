@@ -30,9 +30,9 @@ export async function generateNextjsProject(
           lint: 'next lint',
         },
         dependencies: {
-          '@plutaslabs/stripe-kit': '^0.0.1',
-          '@plutaslabs/stripe-kit-next': '^0.0.1',
-          '@plutaslabs/stripe-kit-react': '^0.0.1',
+          '@plutaslab/stripe-kit': '^0.0.1',
+          '@plutaslab/stripe-kit-next': '^0.0.1',
+          '@plutaslab/stripe-kit-react': '^0.0.1',
           '@stripe/stripe-js': '^5.5.0',
           next: '^15.0.0',
           react: '^19.0.0',
@@ -103,7 +103,7 @@ export default nextConfig
   writeFile(
     projectPath,
     `lib/stripe.${ext}`,
-    `import { StripeKit } from '@plutaslabs/stripe-kit'
+    `import { StripeKit } from '@plutaslab/stripe-kit'
 
 export const stripe = new StripeKit({
   secretKey: process.env.STRIPE_SECRET_KEY!,
@@ -117,7 +117,7 @@ export const stripe = new StripeKit({
     projectPath,
     `app/layout.${tsx}`,
     `import type { Metadata } from 'next'
-import { StripeKitProvider } from '@plutaslabs/stripe-kit-react'
+import { StripeKitProvider } from '@plutaslab/stripe-kit-react'
 import './globals.css'
 
 export const metadata${typescript ? ': Metadata' : ''} = {
@@ -148,7 +148,7 @@ export default function RootLayout({
   writeFile(
     projectPath,
     `app/page.${tsx}`,
-    `import { CheckoutButton } from '@plutaslabs/stripe-kit-react'
+    `import { CheckoutButton } from '@plutaslab/stripe-kit-react'
 
 export default function Home() {
   return (

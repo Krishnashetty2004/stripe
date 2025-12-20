@@ -41,10 +41,10 @@ importers:
 
   examples/express-api:
     dependencies:
-      '@plutaslabs/stripe-kit':
+      '@plutaslab/stripe-kit':
         specifier: workspace:*
         version: link:../../packages/core
-      '@plutaslabs/stripe-kit-express':
+      '@plutaslab/stripe-kit-express':
         specifier: workspace:*
         version: link:../../packages/express
       cors:
@@ -78,13 +78,13 @@ importers:
 
   examples/nextjs-app-router:
     dependencies:
-      '@plutaslabs/stripe-kit':
+      '@plutaslab/stripe-kit':
         specifier: workspace:*
         version: link:../../packages/core
-      '@plutaslabs/stripe-kit-next':
+      '@plutaslab/stripe-kit-next':
         specifier: workspace:*
         version: link:../../packages/next
-      '@plutaslabs/stripe-kit-react':
+      '@plutaslab/stripe-kit-react':
         specifier: workspace:*
         version: link:../../packages/react
       next:
@@ -161,7 +161,7 @@ importers:
 
   packages/core:
     dependencies:
-      '@plutaslabs/stripe-kit-types':
+      '@plutaslab/stripe-kit-types':
         specifier: workspace:*
         version: link:../types
     devDependencies:
@@ -183,10 +183,10 @@ importers:
 
   packages/express:
     dependencies:
-      '@plutaslabs/stripe-kit':
+      '@plutaslab/stripe-kit':
         specifier: workspace:*
         version: link:../core
-      '@plutaslabs/stripe-kit-types':
+      '@plutaslab/stripe-kit-types':
         specifier: workspace:*
         version: link:../types
     devDependencies:
@@ -214,10 +214,10 @@ importers:
 
   packages/next:
     dependencies:
-      '@plutaslabs/stripe-kit':
+      '@plutaslab/stripe-kit':
         specifier: workspace:*
         version: link:../core
-      '@plutaslabs/stripe-kit-types':
+      '@plutaslab/stripe-kit-types':
         specifier: workspace:*
         version: link:../types
     devDependencies:
@@ -251,7 +251,7 @@ importers:
 
   packages/react:
     dependencies:
-      '@plutaslabs/stripe-kit-types':
+      '@plutaslab/stripe-kit-types':
         specifier: workspace:*
         version: link:../types
     devDependencies:

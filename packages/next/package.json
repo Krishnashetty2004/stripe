@@ -1,12 +1,12 @@
 {
-  "name": "@plutaslabs/stripe-kit-next",
+  "name": "@plutaslab/stripe-kit-next",
   "version": "0.1.0",
   "description": "Next.js adapter for Stripe Kit",
   "author": "Plutas Labs",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/plutaslabs/stripe-kit.git",
+    "url": "https://github.com/plutaslab/stripe-kit.git",
     "directory": "packages/next"
   },
   "keywords": [
@@ -48,8 +48,8 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@plutaslabs/stripe-kit": "workspace:*",
-    "@plutaslabs/stripe-kit-types": "workspace:*"
+    "@plutaslab/stripe-kit": "workspace:*",
+    "@plutaslab/stripe-kit-types": "workspace:*"
   },
   "devDependencies": {
     "next": "^15.0.0",

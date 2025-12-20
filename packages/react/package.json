@@ -1,12 +1,12 @@
 {
-  "name": "@plutaslabs/stripe-kit-react",
+  "name": "@plutaslab/stripe-kit-react",
   "version": "0.1.0",
   "description": "React components and hooks for Stripe Kit",
   "author": "Plutas Labs",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/plutaslabs/stripe-kit.git",
+    "url": "https://github.com/plutaslab/stripe-kit.git",
     "directory": "packages/react"
   },
   "keywords": [
@@ -40,7 +40,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@plutaslabs/stripe-kit-types": "workspace:*"
+    "@plutaslab/stripe-kit-types": "workspace:*"
   },
   "devDependencies": {
     "@stripe/react-stripe-js": "^3.1.1",

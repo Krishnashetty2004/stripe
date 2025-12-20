@@ -2,7 +2,7 @@
 
 The complete Stripe integration toolkit for modern applications.
 
-[![npm version](https://badge.fury.io/js/@plutaslabs%2Fstripe-kit.svg)](https://www.npmjs.com/package/@plutaslabs/stripe-kit)
+[![npm version](https://badge.fury.io/js/@plutaslab%2Fstripe-kit.svg)](https://www.npmjs.com/package/@plutaslab/stripe-kit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Features
@@ -24,20 +24,20 @@ The complete Stripe integration toolkit for modern applications.
 
 | Package | Description |
 |---------|-------------|
-| [`@plutaslabs/stripe-kit`](./packages/core) | Core SDK - works with any framework |
-| [`@plutaslabs/stripe-kit-next`](./packages/next) | Next.js App Router & Pages Router |
-| [`@plutaslabs/stripe-kit-express`](./packages/express) | Express middleware |
-| [`@plutaslabs/stripe-kit-react`](./packages/react) | React hooks & components |
+| [`@plutaslab/stripe-kit`](./packages/core) | Core SDK - works with any framework |
+| [`@plutaslab/stripe-kit-next`](./packages/next) | Next.js App Router & Pages Router |
+| [`@plutaslab/stripe-kit-express`](./packages/express) | Express middleware |
+| [`@plutaslab/stripe-kit-react`](./packages/react) | React hooks & components |
 | [`create-stripe-kit`](./packages/cli) | CLI project scaffolder |
 
 ## Quick Start
 
 ```bash
-npm install @plutaslabs/stripe-kit stripe
+npm install @plutaslab/stripe-kit stripe
 ```
 
 ```typescript
-import { StripeKit } from '@plutaslabs/stripe-kit'
+import { StripeKit } from '@plutaslab/stripe-kit'
 
 const stripe = new StripeKit({
   secretKey: process.env.STRIPE_SECRET_KEY!,
@@ -78,5 +78,5 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for details.
 
 ## License
 
-MIT © [Stripe Kit Contributors](https://github.com/plutaslabs/stripe-kit)
+MIT © [Stripe Kit Contributors](https://github.com/plutaslab/stripe-kit)
 # stripe

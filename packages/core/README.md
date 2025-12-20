@@ -1,21 +1,21 @@
-# @plutaslabs/stripe-kit
+# @plutaslab/stripe-kit
 
 The complete Stripe integration toolkit for modern applications.
 
 ## Installation
 
 ```bash
-npm install @plutaslabs/stripe-kit stripe
+npm install @plutaslab/stripe-kit stripe
 # or
-pnpm add @plutaslabs/stripe-kit stripe
+pnpm add @plutaslab/stripe-kit stripe
 # or
-yarn add @plutaslabs/stripe-kit stripe
+yarn add @plutaslab/stripe-kit stripe
 ```
 
 ## Quick Start
 
 ```typescript
-import { StripeKit } from '@plutaslabs/stripe-kit'
+import { StripeKit } from '@plutaslab/stripe-kit'
 
 const stripe = new StripeKit({
   secretKey: process.env.STRIPE_SECRET_KEY!,
@@ -61,7 +61,7 @@ const handler = stripe.webhooks.handler({
 
 ## Documentation
 
-See the [full documentation](https://github.com/plutaslabs/stripe-kit#readme).
+See the [full documentation](https://github.com/plutaslab/stripe-kit#readme).
 
 ## License
 

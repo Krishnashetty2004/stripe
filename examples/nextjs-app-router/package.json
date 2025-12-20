@@ -9,9 +9,9 @@
     "stripe:listen": "stripe listen --forward-to localhost:3000/api/webhooks/stripe"
   },
   "dependencies": {
-    "@plutaslabs/stripe-kit": "workspace:*",
-    "@plutaslabs/stripe-kit-next": "workspace:*",
-    "@plutaslabs/stripe-kit-react": "workspace:*",
+    "@plutaslab/stripe-kit": "workspace:*",
+    "@plutaslab/stripe-kit-next": "workspace:*",
+    "@plutaslab/stripe-kit-react": "workspace:*",
     "next": "^14.2.0",
     "react": "^18.3.0",
     "react-dom": "^18.3.0",

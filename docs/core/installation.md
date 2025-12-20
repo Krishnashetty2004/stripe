@@ -9,11 +9,11 @@
 ## Install
 
 ```bash
-npm install @plutaslabs/stripe-kit stripe
+npm install @plutaslab/stripe-kit stripe
 # or
-pnpm add @plutaslabs/stripe-kit stripe
+pnpm add @plutaslab/stripe-kit stripe
 # or
-yarn add @plutaslabs/stripe-kit stripe
+yarn add @plutaslab/stripe-kit stripe
 ```
 
 ## Configuration
@@ -21,7 +21,7 @@ yarn add @plutaslabs/stripe-kit stripe
 Create a Stripe Kit instance:
 
 ```typescript
-import { StripeKit } from '@plutaslabs/stripe-kit'
+import { StripeKit } from '@plutaslab/stripe-kit'
 
 export const stripe = new StripeKit({
   // Required: Your Stripe secret key

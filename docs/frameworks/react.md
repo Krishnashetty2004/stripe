@@ -5,7 +5,7 @@ Use pre-built React components for common Stripe patterns.
 ## Installation
 
 ```bash
-npm install @plutaslabs/stripe-kit-react
+npm install @plutaslab/stripe-kit-react
 ```
 
 ## Provider
@@ -13,7 +13,7 @@ npm install @plutaslabs/stripe-kit-react
 Wrap your app with the provider:
 
 ```tsx
-import { StripeKitProvider } from '@plutaslabs/stripe-kit-react'
+import { StripeKitProvider } from '@plutaslab/stripe-kit-react'
 
 function App() {
   return (
@@ -32,7 +32,7 @@ function App() {
 ### CheckoutButton
 
 ```tsx
-import { CheckoutButton } from '@plutaslabs/stripe-kit-react'
+import { CheckoutButton } from '@plutaslab/stripe-kit-react'
 
 <CheckoutButton
   priceId="price_xxx"
@@ -47,7 +47,7 @@ import { CheckoutButton } from '@plutaslabs/stripe-kit-react'
 ### PricingTable
 
 ```tsx
-import { PricingTable } from '@plutaslabs/stripe-kit-react'
+import { PricingTable } from '@plutaslab/stripe-kit-react'
 
 const plans = [
   {
@@ -83,7 +83,7 @@ const plans = [
 ### SubscriptionStatus
 
 ```tsx
-import { SubscriptionStatus } from '@plutaslabs/stripe-kit-react'
+import { SubscriptionStatus } from '@plutaslab/stripe-kit-react'
 
 <SubscriptionStatus
   customerId={user.stripeCustomerId}
@@ -97,7 +97,7 @@ import { SubscriptionStatus } from '@plutaslabs/stripe-kit-react'
 ### useCheckout
 
 ```tsx
-import { useCheckout } from '@plutaslabs/stripe-kit-react'
+import { useCheckout } from '@plutaslab/stripe-kit-react'
 
 function MyComponent() {
   const { checkout, isLoading } = useCheckout()
@@ -120,7 +120,7 @@ function MyComponent() {
 ### useSubscription
 
 ```tsx
-import { useSubscription } from '@plutaslabs/stripe-kit-react'
+import { useSubscription } from '@plutaslab/stripe-kit-react'
 
 function MyComponent() {
   const { subscription, isLoading, cancel, resume } = useSubscription({

@@ -6,7 +6,7 @@ Thank you for your interest in contributing to Stripe Kit! This document provide
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/plutaslabs/stripe-kit.git
+   git clone https://github.com/plutaslab/stripe-kit.git
    cd stripe-kit
    ```
 

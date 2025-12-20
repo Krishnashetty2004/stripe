@@ -1,5 +1,5 @@
-import type { StripeKit } from '@plutaslabs/stripe-kit'
-import type { WebhookHandlerOptions, WebhookHandlers } from '@plutaslabs/stripe-kit-types'
+import type { StripeKit } from '@plutaslab/stripe-kit'
+import type { WebhookHandlerOptions, WebhookHandlers } from '@plutaslab/stripe-kit-types'
 import type { NextFunction, Request, Response } from 'express'
 
 declare module 'express' {

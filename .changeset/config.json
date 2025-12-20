@@ -5,11 +5,11 @@
   "fixed": [],
   "linked": [
     [
-      "@plutaslabs/stripe-kit",
-      "@plutaslabs/stripe-kit-next",
-      "@plutaslabs/stripe-kit-express",
-      "@plutaslabs/stripe-kit-react",
-      "@plutaslabs/stripe-kit-types"
+      "@plutaslab/stripe-kit",
+      "@plutaslab/stripe-kit-next",
+      "@plutaslab/stripe-kit-express",
+      "@plutaslab/stripe-kit-react",
+      "@plutaslab/stripe-kit-types"
     ]
   ],
   "access": "public",

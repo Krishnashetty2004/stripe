@@ -1,4 +1,4 @@
-import type { StripeKitConfig } from '@plutaslabs/stripe-kit-types'
+import type { StripeKitConfig } from '@plutaslab/stripe-kit-types'
 
 export function validateConfig(config: Partial<StripeKitConfig>): void {
   if (!config.secretKey) {

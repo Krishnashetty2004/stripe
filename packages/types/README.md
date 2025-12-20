@@ -1,15 +1,15 @@
-# @plutaslabs/stripe-kit-types
+# @plutaslab/stripe-kit-types
 
 TypeScript type definitions for Stripe Kit.
 
 ## Installation
 
 ```bash
-npm install @plutaslabs/stripe-kit-types
+npm install @plutaslab/stripe-kit-types
 # or
-pnpm add @plutaslabs/stripe-kit-types
+pnpm add @plutaslab/stripe-kit-types
 # or
-yarn add @plutaslabs/stripe-kit-types
+yarn add @plutaslab/stripe-kit-types
 ```
 
 ## Usage
@@ -20,7 +20,7 @@ import type {
   CreateCustomerInput,
   CheckoutSessionOptions,
   WebhookHandlers,
-} from '@plutaslabs/stripe-kit-types'
+} from '@plutaslab/stripe-kit-types'
 ```
 
 ## License

@@ -5,14 +5,14 @@ Use Stripe Kit with Express.js.
 ## Installation
 
 ```bash
-npm install @plutaslabs/stripe-kit @plutaslabs/stripe-kit-express stripe
+npm install @plutaslab/stripe-kit @plutaslab/stripe-kit-express stripe
 ```
 
 ## Setup
 
 ```typescript
 // src/lib/stripe.ts
-import { StripeKit } from '@plutaslabs/stripe-kit'
+import { StripeKit } from '@plutaslab/stripe-kit'
 
 export const stripe = new StripeKit({
   secretKey: process.env.STRIPE_SECRET_KEY!,

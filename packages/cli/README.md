@@ -57,8 +57,8 @@ npx create-stripe-kit my-app --skip-install
 A full-stack Next.js application with:
 - App Router
 - React Server Components
-- @plutaslabs/stripe-kit for server-side Stripe operations
-- @plutaslabs/stripe-kit-react for client-side components
+- @plutaslab/stripe-kit for server-side Stripe operations
+- @plutaslab/stripe-kit-react for client-side components
 - Pre-configured webhook handling
 - Checkout and portal integration
 
@@ -66,7 +66,7 @@ A full-stack Next.js application with:
 
 A backend API server with:
 - Express 5
-- @plutaslabs/stripe-kit for Stripe operations
+- @plutaslab/stripe-kit for Stripe operations
 - Pre-configured webhook handling
 - Checkout and portal endpoints
 - CORS for frontend integration

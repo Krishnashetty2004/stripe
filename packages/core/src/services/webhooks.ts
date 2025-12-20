@@ -2,7 +2,7 @@ import type {
   StripeKitContext,
   WebhookHandlerOptions,
   WebhookHandlers,
-} from '@plutaslabs/stripe-kit-types'
+} from '@plutaslab/stripe-kit-types'
 import type Stripe from 'stripe'
 import { WebhookVerificationError } from '../errors.js'
 import type { Logger } from '../utils/logger.js'

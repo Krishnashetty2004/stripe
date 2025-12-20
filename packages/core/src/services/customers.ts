@@ -4,7 +4,7 @@ import type {
   ListCustomersParams,
   StripeKitContext,
   UpdateCustomerInput,
-} from '@plutaslabs/stripe-kit-types'
+} from '@plutaslab/stripe-kit-types'
 import { handleStripeError } from '../errors.js'
 import type { Logger } from '../utils/logger.js'
 
