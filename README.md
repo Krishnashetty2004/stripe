@@ -2,6 +2,7 @@
 
 The complete Stripe integration toolkit for modern applications.
 
+[![CI](https://github.com/Krishnashetty2004/stripe/actions/workflows/ci.yml/badge.svg)](https://github.com/Krishnashetty2004/stripe/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/@plutaslab/stripe-kit.svg)](https://www.npmjs.com/package/@plutaslab/stripe-kit)
 [![npm downloads](https://img.shields.io/npm/dm/@plutaslab/stripe-kit.svg)](https://www.npmjs.com/package/@plutaslab/stripe-kit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
