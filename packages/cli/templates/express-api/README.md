@@ -1,6 +1,6 @@
 # {{projectName}} API
 
-A Stripe-powered API backend built with [Stripe Kit](https://github.com/anthropics/stripe-kit).
+A Stripe-powered API backend built with [Stripe Kit](https://github.com/plutaslabs/stripe-kit).
 
 ## Getting Started
 
@@ -90,5 +90,5 @@ npm start
 
 ## Learn More
 
-- [Stripe Kit Documentation](https://github.com/anthropics/stripe-kit)
+- [Stripe Kit Documentation](https://github.com/plutaslabs/stripe-kit)
 - [Stripe Documentation](https://stripe.com/docs)

@@ -8,7 +8,7 @@ import type {
   StripeKitContext,
   Transfer,
   TransferOptions,
-} from '@anthropic-stripe/types'
+} from '@plutaslabs/stripe-kit-types'
 import { handleStripeError } from '../errors.js'
 import type { Logger } from '../utils/logger.js'
 

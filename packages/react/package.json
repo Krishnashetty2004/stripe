@@ -1,15 +1,22 @@
 {
-  "name": "@anthropic-stripe/react",
-  "version": "0.0.1",
+  "name": "@plutaslabs/stripe-kit-react",
+  "version": "0.1.0",
   "description": "React components and hooks for Stripe Kit",
-  "author": "Stripe Kit Contributors",
+  "author": "Plutas Labs",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/anthropics/stripe-kit.git",
+    "url": "https://github.com/plutaslabs/stripe-kit.git",
     "directory": "packages/react"
   },
-  "keywords": ["stripe", "react", "hooks", "components", "payments", "checkout"],
+  "keywords": [
+    "stripe",
+    "react",
+    "hooks",
+    "components",
+    "payments",
+    "checkout"
+  ],
   "type": "module",
   "exports": {
     ".": {
@@ -21,7 +28,9 @@
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
@@ -31,7 +40,7 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@anthropic-stripe/types": "workspace:*"
+    "@plutaslabs/stripe-kit-types": "workspace:*"
   },
   "devDependencies": {
     "@stripe/react-stripe-js": "^3.1.1",

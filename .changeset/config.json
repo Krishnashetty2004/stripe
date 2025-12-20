@@ -5,11 +5,11 @@
   "fixed": [],
   "linked": [
     [
-      "@anthropic-stripe/core",
-      "@anthropic-stripe/next",
-      "@anthropic-stripe/express",
-      "@anthropic-stripe/react",
-      "@anthropic-stripe/types"
+      "@plutaslabs/stripe-kit",
+      "@plutaslabs/stripe-kit-next",
+      "@plutaslabs/stripe-kit-express",
+      "@plutaslabs/stripe-kit-react",
+      "@plutaslabs/stripe-kit-types"
     ]
   ],
   "access": "public",

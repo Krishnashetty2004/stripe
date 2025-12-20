@@ -10,9 +10,9 @@
     "stripe:listen": "stripe listen --forward-to localhost:3000/api/webhooks/stripe"
   },
   "dependencies": {
-    "@anthropic-stripe/core": "^0.0.1",
-    "@anthropic-stripe/next": "^0.0.1",
-    "@anthropic-stripe/react": "^0.0.1",
+    "@plutaslabs/stripe-kit": "^0.0.1",
+    "@plutaslabs/stripe-kit-next": "^0.0.1",
+    "@plutaslabs/stripe-kit-react": "^0.0.1",
     "next": "^14.2.0",
     "react": "^18.3.0",
     "react-dom": "^18.3.0",

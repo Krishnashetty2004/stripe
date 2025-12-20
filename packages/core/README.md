@@ -1,21 +1,21 @@
-# @anthropic-stripe/core
+# @plutaslabs/stripe-kit
 
 The complete Stripe integration toolkit for modern applications.
 
 ## Installation
 
 ```bash
-npm install @anthropic-stripe/core stripe
+npm install @plutaslabs/stripe-kit stripe
 # or
-pnpm add @anthropic-stripe/core stripe
+pnpm add @plutaslabs/stripe-kit stripe
 # or
-yarn add @anthropic-stripe/core stripe
+yarn add @plutaslabs/stripe-kit stripe
 ```
 
 ## Quick Start
 
 ```typescript
-import { StripeKit } from '@anthropic-stripe/core'
+import { StripeKit } from '@plutaslabs/stripe-kit'
 
 const stripe = new StripeKit({
   secretKey: process.env.STRIPE_SECRET_KEY!,
@@ -61,7 +61,7 @@ const handler = stripe.webhooks.handler({
 
 ## Documentation
 
-See the [full documentation](https://github.com/anthropics/stripe-kit#readme).
+See the [full documentation](https://github.com/plutaslabs/stripe-kit#readme).
 
 ## License
 

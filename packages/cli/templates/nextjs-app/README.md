@@ -1,6 +1,6 @@
 # {{projectName}}
 
-A SaaS application with Stripe payments, built with [Stripe Kit](https://github.com/anthropics/stripe-kit).
+A SaaS application with Stripe payments, built with [Stripe Kit](https://github.com/plutaslabs/stripe-kit).
 
 ## Getting Started
 
@@ -87,6 +87,6 @@ Deploy to Vercel:
 
 ## Learn More
 
-- [Stripe Kit Documentation](https://github.com/anthropics/stripe-kit)
+- [Stripe Kit Documentation](https://github.com/plutaslabs/stripe-kit)
 - [Stripe Documentation](https://stripe.com/docs)
 - [Next.js Documentation](https://nextjs.org/docs)

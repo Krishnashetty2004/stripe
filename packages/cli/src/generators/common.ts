@@ -82,7 +82,7 @@ FRONTEND_URL=http://localhost:3000
 export function generateReadme(name: string, template: string): string {
   return `# ${name}
 
-A Stripe-powered application built with [Stripe Kit](https://github.com/anthropics/stripe-kit).
+A Stripe-powered application built with [Stripe Kit](https://github.com/plutaslabs/stripe-kit).
 
 ## Getting Started
 
@@ -119,7 +119,7 @@ A Stripe-powered application built with [Stripe Kit](https://github.com/anthropi
 
 ## Documentation
 
-- [Stripe Kit Documentation](https://github.com/anthropics/stripe-kit)
+- [Stripe Kit Documentation](https://github.com/plutaslabs/stripe-kit)
 - [Stripe Documentation](https://stripe.com/docs)
 
 ## License

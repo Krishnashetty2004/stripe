@@ -1,15 +1,15 @@
-# @anthropic-stripe/types
+# @plutaslabs/stripe-kit-types
 
 TypeScript type definitions for Stripe Kit.
 
 ## Installation
 
 ```bash
-npm install @anthropic-stripe/types
+npm install @plutaslabs/stripe-kit-types
 # or
-pnpm add @anthropic-stripe/types
+pnpm add @plutaslabs/stripe-kit-types
 # or
-yarn add @anthropic-stripe/types
+yarn add @plutaslabs/stripe-kit-types
 ```
 
 ## Usage
@@ -20,7 +20,7 @@ import type {
   CreateCustomerInput,
   CheckoutSessionOptions,
   WebhookHandlers,
-} from '@anthropic-stripe/types'
+} from '@plutaslabs/stripe-kit-types'
 ```
 
 ## License

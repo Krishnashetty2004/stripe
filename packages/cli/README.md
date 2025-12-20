@@ -1,11 +1,11 @@
-# create-stripe-app
+# create-stripe-kit
 
 CLI to scaffold Stripe Kit projects.
 
 ## Usage
 
 ```bash
-npx create-stripe-app
+npx create-stripe-kit
 # or
 pnpm create stripe-app
 # or
@@ -15,7 +15,7 @@ yarn create stripe-app
 ## Options
 
 ```bash
-npx create-stripe-app [project-name] [options]
+npx create-stripe-kit [project-name] [options]
 
 Options:
   -t, --template <template>  Template to use (nextjs, express) [default: nextjs]
@@ -35,19 +35,19 @@ Options:
 Create a Next.js project with TypeScript:
 
 ```bash
-npx create-stripe-app my-app
+npx create-stripe-kit my-app
 ```
 
 Create an Express API:
 
 ```bash
-npx create-stripe-app my-api --template express
+npx create-stripe-kit my-api --template express
 ```
 
 Skip dependency installation:
 
 ```bash
-npx create-stripe-app my-app --skip-install
+npx create-stripe-kit my-app --skip-install
 ```
 
 ## Templates
@@ -57,8 +57,8 @@ npx create-stripe-app my-app --skip-install
 A full-stack Next.js application with:
 - App Router
 - React Server Components
-- @anthropic-stripe/core for server-side Stripe operations
-- @anthropic-stripe/react for client-side components
+- @plutaslabs/stripe-kit for server-side Stripe operations
+- @plutaslabs/stripe-kit-react for client-side components
 - Pre-configured webhook handling
 - Checkout and portal integration
 
@@ -66,7 +66,7 @@ A full-stack Next.js application with:
 
 A backend API server with:
 - Express 5
-- @anthropic-stripe/core for Stripe operations
+- @plutaslabs/stripe-kit for Stripe operations
 - Pre-configured webhook handling
 - Checkout and portal endpoints
 - CORS for frontend integration

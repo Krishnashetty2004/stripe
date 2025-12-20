@@ -1,5 +1,5 @@
-import type { StripeKit } from '@anthropic-stripe/core'
-import type { CheckoutSessionOptions } from '@anthropic-stripe/types'
+import type { StripeKit } from '@plutaslabs/stripe-kit'
+import type { CheckoutSessionOptions } from '@plutaslabs/stripe-kit-types'
 /// <reference types="next" />
 import { redirect } from 'next/navigation'
 

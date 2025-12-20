@@ -5,7 +5,7 @@ import type {
   StripeKitContext,
   Subscription,
   UpdateSubscriptionOptions,
-} from '@anthropic-stripe/types'
+} from '@plutaslabs/stripe-kit-types'
 import { handleStripeError } from '../errors.js'
 import type { Logger } from '../utils/logger.js'
 

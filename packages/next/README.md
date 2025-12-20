@@ -1,11 +1,11 @@
-# @anthropic-stripe/next
+# @plutaslabs/stripe-kit-next
 
 Next.js adapter for Stripe Kit - seamless Stripe integration for Next.js applications.
 
 ## Installation
 
 ```bash
-npm install @anthropic-stripe/next @anthropic-stripe/core stripe
+npm install @plutaslabs/stripe-kit-next @plutaslabs/stripe-kit stripe
 ```
 
 ## Quick Start
@@ -14,7 +14,7 @@ npm install @anthropic-stripe/next @anthropic-stripe/core stripe
 
 ```typescript
 // app/api/webhooks/stripe/route.ts
-import { createWebhookHandler } from '@anthropic-stripe/next/app'
+import { createWebhookHandler } from '@plutaslabs/stripe-kit-next/app'
 import { stripe } from '@/lib/stripe'
 
 export const POST = createWebhookHandler(stripe, {
@@ -28,7 +28,7 @@ export const POST = createWebhookHandler(stripe, {
 
 ```typescript
 // pages/api/webhooks/stripe.ts
-import { createWebhookHandler } from '@anthropic-stripe/next/pages'
+import { createWebhookHandler } from '@plutaslabs/stripe-kit-next/pages'
 import { stripe } from '@/lib/stripe'
 
 export default createWebhookHandler(stripe, {

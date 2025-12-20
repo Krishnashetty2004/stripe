@@ -1,6 +1,6 @@
 # Stripe Kit Next.js Example
 
-A complete SaaS application with Stripe payments using [Stripe Kit](https://github.com/anthropics/stripe-kit).
+A complete SaaS application with Stripe payments using [Stripe Kit](https://github.com/plutaslabs/stripe-kit).
 
 ## Getting Started
 

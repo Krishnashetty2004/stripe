@@ -1,15 +1,21 @@
 {
-  "name": "@anthropic-stripe/express",
-  "version": "0.0.1",
+  "name": "@plutaslabs/stripe-kit-express",
+  "version": "0.1.0",
   "description": "Express middleware for Stripe Kit",
-  "author": "Stripe Kit Contributors",
+  "author": "Plutas Labs",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/anthropics/stripe-kit.git",
+    "url": "https://github.com/plutaslabs/stripe-kit.git",
     "directory": "packages/express"
   },
-  "keywords": ["stripe", "express", "payments", "webhooks", "middleware"],
+  "keywords": [
+    "stripe",
+    "express",
+    "payments",
+    "webhooks",
+    "middleware"
+  ],
   "type": "module",
   "exports": {
     ".": {
@@ -21,7 +27,9 @@
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsup",
     "dev": "tsup --watch",
@@ -31,8 +39,8 @@
     "clean": "rimraf dist"
   },
   "dependencies": {
-    "@anthropic-stripe/core": "workspace:*",
-    "@anthropic-stripe/types": "workspace:*"
+    "@plutaslabs/stripe-kit": "workspace:*",
+    "@plutaslabs/stripe-kit-types": "workspace:*"
   },
   "devDependencies": {
     "@types/express": "^5.0.0",

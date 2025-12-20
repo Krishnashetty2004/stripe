@@ -1,4 +1,4 @@
-import type { StripeKit } from '@anthropic-stripe/core'
+import type { StripeKit } from '@plutaslabs/stripe-kit'
 import { type IRouter, Router } from 'express'
 
 export interface PortalRoutesOptions {

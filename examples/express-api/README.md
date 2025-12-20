@@ -1,6 +1,6 @@
 # Stripe Kit Express Example
 
-A Stripe-powered API backend using [Stripe Kit](https://github.com/anthropics/stripe-kit).
+A Stripe-powered API backend using [Stripe Kit](https://github.com/plutaslabs/stripe-kit).
 
 ## Getting Started
 

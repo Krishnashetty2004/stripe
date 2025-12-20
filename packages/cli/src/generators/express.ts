@@ -29,8 +29,8 @@ export async function generateExpressProject(
           start: typescript ? 'node dist/index.js' : 'node src/index.js',
         },
         dependencies: {
-          '@anthropic-stripe/core': '^0.0.1',
-          '@anthropic-stripe/express': '^0.0.1',
+          '@plutaslabs/stripe-kit': '^0.0.1',
+          '@plutaslabs/stripe-kit-express': '^0.0.1',
           cors: '^2.8.5',
           dotenv: '^16.4.7',
           express: '^5.0.0',
@@ -117,7 +117,7 @@ app.listen(port, () => {
   writeFile(
     projectPath,
     `src/lib/stripe.${ext}`,
-    `import { StripeKit } from '@anthropic-stripe/core'
+    `import { StripeKit } from '@plutaslabs/stripe-kit'
 
 export const stripe = new StripeKit({
   secretKey: process.env.STRIPE_SECRET_KEY!,

@@ -7,7 +7,7 @@ Complete API reference for Stripe Kit.
 The main entry point for all Stripe operations.
 
 ```typescript
-import { StripeKit } from '@anthropic-stripe/core'
+import { StripeKit } from '@plutaslabs/stripe-kit'
 
 const stripe = new StripeKit({
   secretKey: string,

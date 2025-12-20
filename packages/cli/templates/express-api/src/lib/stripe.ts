@@ -1,4 +1,4 @@
-import { StripeKit } from '@anthropic-stripe/core'
+import { StripeKit } from '@plutaslabs/stripe-kit'
 
 if (!process.env.STRIPE_SECRET_KEY) {
   throw new Error('STRIPE_SECRET_KEY is not set')

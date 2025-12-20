@@ -5,7 +5,7 @@ Use Stripe Kit with Next.js App Router and Pages Router.
 ## Installation
 
 ```bash
-npm install @anthropic-stripe/core @anthropic-stripe/next stripe
+npm install @plutaslabs/stripe-kit @plutaslabs/stripe-kit-next stripe
 ```
 
 ## Setup
@@ -14,7 +14,7 @@ npm install @anthropic-stripe/core @anthropic-stripe/next stripe
 
 ```typescript
 // lib/stripe.ts
-import { StripeKit } from '@anthropic-stripe/core'
+import { StripeKit } from '@plutaslabs/stripe-kit'
 
 export const stripe = new StripeKit({
   secretKey: process.env.STRIPE_SECRET_KEY!,

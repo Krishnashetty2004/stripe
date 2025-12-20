@@ -7,7 +7,7 @@ Get up and running with Stripe Kit in minutes.
 The fastest way to start is using our CLI:
 
 ```bash
-npx create-stripe-app my-app
+npx create-stripe-kit my-app
 ```
 
 This will:
@@ -21,27 +21,27 @@ This will:
 ### 1. Install packages
 
 ```bash
-npm install @anthropic-stripe/core stripe
+npm install @plutaslabs/stripe-kit stripe
 ```
 
 For framework-specific adapters:
 
 ```bash
 # Next.js
-npm install @anthropic-stripe/next
+npm install @plutaslabs/stripe-kit-next
 
 # Express
-npm install @anthropic-stripe/express
+npm install @plutaslabs/stripe-kit-express
 
 # React components
-npm install @anthropic-stripe/react
+npm install @plutaslabs/stripe-kit-react
 ```
 
 ### 2. Initialize Stripe Kit
 
 ```typescript
 // lib/stripe.ts
-import { StripeKit } from '@anthropic-stripe/core'
+import { StripeKit } from '@plutaslabs/stripe-kit'
 
 export const stripe = new StripeKit({
   secretKey: process.env.STRIPE_SECRET_KEY!,

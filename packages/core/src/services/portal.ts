@@ -3,7 +3,7 @@ import type {
   PortalConfigurationOptions,
   PortalSessionOptions,
   StripeKitContext,
-} from '@anthropic-stripe/types'
+} from '@plutaslabs/stripe-kit-types'
 import type Stripe from 'stripe'
 import { handleStripeError } from '../errors.js'
 import type { Logger } from '../utils/logger.js'

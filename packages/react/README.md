@@ -1,15 +1,15 @@
-# @anthropic-stripe/react
+# @plutaslabs/stripe-kit-react
 
 React components and hooks for Stripe Kit.
 
 ## Installation
 
 ```bash
-npm install @anthropic-stripe/react @stripe/stripe-js
+npm install @plutaslabs/stripe-kit-react @stripe/stripe-js
 # or
-pnpm add @anthropic-stripe/react @stripe/stripe-js
+pnpm add @plutaslabs/stripe-kit-react @stripe/stripe-js
 # or
-yarn add @anthropic-stripe/react @stripe/stripe-js
+yarn add @plutaslabs/stripe-kit-react @stripe/stripe-js
 ```
 
 ## Quick Start
@@ -17,7 +17,7 @@ yarn add @anthropic-stripe/react @stripe/stripe-js
 ### 1. Wrap your app with StripeKitProvider
 
 ```tsx
-import { StripeKitProvider } from '@anthropic-stripe/react'
+import { StripeKitProvider } from '@plutaslabs/stripe-kit-react'
 
 function App() {
   return (
@@ -34,7 +34,7 @@ function App() {
 ### 2. Use the CheckoutButton
 
 ```tsx
-import { CheckoutButton } from '@anthropic-stripe/react'
+import { CheckoutButton } from '@plutaslabs/stripe-kit-react'
 
 function PricingPage() {
   return (
@@ -53,7 +53,7 @@ function PricingPage() {
 ### 3. Display a Pricing Table
 
 ```tsx
-import { PricingTable } from '@anthropic-stripe/react'
+import { PricingTable } from '@plutaslabs/stripe-kit-react'
 
 const plans = [
   {
@@ -86,7 +86,7 @@ function PricingPage() {
 ### useCheckout
 
 ```tsx
-import { useCheckout } from '@anthropic-stripe/react'
+import { useCheckout } from '@plutaslabs/stripe-kit-react'
 
 function CustomCheckout() {
   const { checkout, isLoading, error } = useCheckout()
@@ -109,7 +109,7 @@ function CustomCheckout() {
 ### useSubscription
 
 ```tsx
-import { useSubscription } from '@anthropic-stripe/react'
+import { useSubscription } from '@plutaslabs/stripe-kit-react'
 
 function SubscriptionManager() {
   const {
@@ -203,7 +203,7 @@ A placeholder payment form (use with @stripe/react-stripe-js for production).
 ```tsx
 import { Elements } from '@stripe/react-stripe-js'
 import { loadStripe } from '@stripe/stripe-js'
-import { PaymentForm } from '@anthropic-stripe/react'
+import { PaymentForm } from '@plutaslabs/stripe-kit-react'
 
 const stripePromise = loadStripe('pk_test_xxx')
 
@@ -233,7 +233,7 @@ Creates a checkout session.
 
 ```ts
 // app/api/stripe/checkout/route.ts (Next.js App Router)
-import { stripe } from '@anthropic-stripe/next'
+import { stripe } from '@plutaslabs/stripe-kit-next'
 
 export async function POST(request: Request) {
   const body = await request.json()
@@ -282,7 +282,7 @@ import type {
   SubscriptionStatusProps,
   UseCheckoutResult,
   UseSubscriptionResult,
-} from '@anthropic-stripe/react'
+} from '@plutaslabs/stripe-kit-react'
 ```
 
 ## License

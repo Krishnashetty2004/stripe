@@ -41,10 +41,10 @@ importers:
 
   examples/express-api:
     dependencies:
-      '@anthropic-stripe/core':
+      '@plutaslabs/stripe-kit':
         specifier: workspace:*
         version: link:../../packages/core
-      '@anthropic-stripe/express':
+      '@plutaslabs/stripe-kit-express':
         specifier: workspace:*
         version: link:../../packages/express
       cors:
@@ -78,13 +78,13 @@ importers:
 
   examples/nextjs-app-router:
     dependencies:
-      '@anthropic-stripe/core':
+      '@plutaslabs/stripe-kit':
         specifier: workspace:*
         version: link:../../packages/core
-      '@anthropic-stripe/next':
+      '@plutaslabs/stripe-kit-next':
         specifier: workspace:*
         version: link:../../packages/next
-      '@anthropic-stripe/react':
+      '@plutaslabs/stripe-kit-react':
         specifier: workspace:*
         version: link:../../packages/react
       next:
@@ -161,7 +161,7 @@ importers:
 
   packages/core:
     dependencies:
-      '@anthropic-stripe/types':
+      '@plutaslabs/stripe-kit-types':
         specifier: workspace:*
         version: link:../types
     devDependencies:
@@ -183,10 +183,10 @@ importers:
 
   packages/express:
     dependencies:
-      '@anthropic-stripe/core':
+      '@plutaslabs/stripe-kit':
         specifier: workspace:*
         version: link:../core
-      '@anthropic-stripe/types':
+      '@plutaslabs/stripe-kit-types':
         specifier: workspace:*
         version: link:../types
     devDependencies:
@@ -214,10 +214,10 @@ importers:
 
   packages/next:
     dependencies:
-      '@anthropic-stripe/core':
+      '@plutaslabs/stripe-kit':
         specifier: workspace:*
         version: link:../core
-      '@anthropic-stripe/types':
+      '@plutaslabs/stripe-kit-types':
         specifier: workspace:*
         version: link:../types
     devDependencies:
@@ -251,7 +251,7 @@ importers:
 
   packages/react:
     dependencies:
-      '@anthropic-stripe/types':
+      '@plutaslabs/stripe-kit-types':
         specifier: workspace:*
         version: link:../types
     devDependencies:

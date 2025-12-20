@@ -10,8 +10,8 @@
     "stripe:listen": "stripe listen --forward-to localhost:3001/webhooks/stripe"
   },
   "dependencies": {
-    "@anthropic-stripe/core": "^0.0.1",
-    "@anthropic-stripe/express": "^0.0.1",
+    "@plutaslabs/stripe-kit": "^0.0.1",
+    "@plutaslabs/stripe-kit-express": "^0.0.1",
     "cors": "^2.8.5",
     "dotenv": "^16.4.0",
     "express": "^4.21.0",

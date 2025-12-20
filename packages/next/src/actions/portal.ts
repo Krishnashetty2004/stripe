@@ -1,5 +1,5 @@
-import type { StripeKit } from '@anthropic-stripe/core'
-import type { PortalSessionOptions } from '@anthropic-stripe/types'
+import type { StripeKit } from '@plutaslabs/stripe-kit'
+import type { PortalSessionOptions } from '@plutaslabs/stripe-kit-types'
 /// <reference types="next" />
 import { redirect } from 'next/navigation'
 

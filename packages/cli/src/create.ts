@@ -111,6 +111,6 @@ export async function create(options: CreateOptions): Promise<void> {
   console.log(pc.cyan(`  ${devCmd}`))
   console.log()
 
-  console.log(pc.dim('Documentation: https://github.com/anthropics/stripe-kit'))
+  console.log(pc.dim('Documentation: https://github.com/plutaslabs/stripe-kit'))
   console.log()
 }

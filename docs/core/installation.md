@@ -9,11 +9,11 @@
 ## Install
 
 ```bash
-npm install @anthropic-stripe/core stripe
+npm install @plutaslabs/stripe-kit stripe
 # or
-pnpm add @anthropic-stripe/core stripe
+pnpm add @plutaslabs/stripe-kit stripe
 # or
-yarn add @anthropic-stripe/core stripe
+yarn add @plutaslabs/stripe-kit stripe
 ```
 
 ## Configuration
@@ -21,7 +21,7 @@ yarn add @anthropic-stripe/core stripe
 Create a Stripe Kit instance:
 
 ```typescript
-import { StripeKit } from '@anthropic-stripe/core'
+import { StripeKit } from '@plutaslabs/stripe-kit'
 
 export const stripe = new StripeKit({
   // Required: Your Stripe secret key

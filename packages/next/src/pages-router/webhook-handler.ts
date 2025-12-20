@@ -1,5 +1,5 @@
-import type { StripeKit } from '@anthropic-stripe/core'
-import type { WebhookHandlerOptions, WebhookHandlers } from '@anthropic-stripe/types'
+import type { StripeKit } from '@plutaslabs/stripe-kit'
+import type { WebhookHandlerOptions, WebhookHandlers } from '@plutaslabs/stripe-kit-types'
 /// <reference types="next" />
 import type { NextApiRequest, NextApiResponse } from 'next'
 

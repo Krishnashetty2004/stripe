@@ -5,7 +5,7 @@ import { create } from './create.js'
 const program = new Command()
 
 program
-  .name('create-stripe-app')
+  .name('create-stripe-kit')
   .description('CLI to scaffold Stripe Kit projects')
   .version('0.0.1')
 
@@ -21,7 +21,7 @@ program
   .option('--skip-git', 'Skip git initialization')
   .action(async (projectName, options) => {
     console.log()
-    console.log(pc.bold(pc.cyan('  create-stripe-app')))
+    console.log(pc.bold(pc.cyan('  create-stripe-kit')))
     console.log()
 
     try {
