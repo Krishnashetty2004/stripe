@@ -80,7 +80,16 @@ See the [examples](./examples) directory for complete working examples:
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md) for details.
 
+## Support
+
+- [GitHub Issues](https://github.com/Krishnashetty2004/stripe/issues) - Bug reports and feature requests
+- [GitHub Discussions](https://github.com/Krishnashetty2004/stripe/discussions) - Questions and community support
+- Email: founders@plutas.in
+
+## Security
+
+For security vulnerabilities, please email founders@plutas.in. See [SECURITY.md](./SECURITY.md) for details.
+
 ## License
 
-MIT © [Stripe Kit Contributors](https://github.com/plutaslab/stripe-kit)
-# stripe
+MIT © [Plutas Labs](https://github.com/Krishnashetty2004/stripe)

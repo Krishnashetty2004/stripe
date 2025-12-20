@@ -6,7 +6,7 @@ Thank you for your interest in contributing to Stripe Kit! This document provide
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/plutaslab/stripe-kit.git
+   git clone https://github.com/Krishnashetty2004/stripe.git
    cd stripe-kit
    ```
 
@@ -84,4 +84,10 @@ This will prompt you to:
 
 ## Questions?
 
-Feel free to open an issue for any questions or concerns.
+- Open a [GitHub Discussion](https://github.com/Krishnashetty2004/stripe/discussions) for questions
+- Email us at founders@plutas.in for private inquiries
+- Check existing [issues](https://github.com/Krishnashetty2004/stripe/issues) for solutions
+
+## Code of Conduct
+
+Please read our [Code of Conduct](./CODE_OF_CONDUCT.md) before contributing.
