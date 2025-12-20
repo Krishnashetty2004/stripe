@@ -13,12 +13,14 @@ export function generateIdempotencyKey(prefix?: string): string {
  */
 export function createIdempotencyKey(...parts: (string | number | undefined)[]): string {
   const data = parts.filter(Boolean).join('_')
-  // Simple hash for deterministic key
-  let hash = 0
+  // djb2 hash algorithm for deterministic key
+  let hash = 5381
   for (let i = 0; i < data.length; i++) {
     const char = data.charCodeAt(i)
-    hash = (hash << 5) - hash + char
-    hash = hash & hash // Convert to 32bit integer
+    hash = ((hash << 5) + hash) ^ char
+    hash = hash | 0 // Convert to 32-bit integer
   }
-  return `idk_${Math.abs(hash).toString(36)}_${Date.now().toString(36)}`
+  // Convert to positive number using unsigned right shift
+  const positiveHash = hash >>> 0
+  return `idk_${positiveHash.toString(36)}_${Date.now().toString(36)}`
 }

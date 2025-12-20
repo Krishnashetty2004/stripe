@@ -1,5 +1,6 @@
 import type { StripeKitConfig, StripeKitContext } from '@plutaslab/stripe-kit-types'
 import Stripe from 'stripe'
+import { validateConfig } from './config.js'
 import { CheckoutService } from './services/checkout.js'
 import { ConnectService } from './services/connect.js'
 import { CustomerService } from './services/customers.js'
@@ -35,10 +36,8 @@ export class StripeKit {
   public readonly invoices: InvoiceService
 
   constructor(config: StripeKitConfig) {
-    // Validate required config
-    if (!config.secretKey) {
-      throw new Error('StripeKit: secretKey is required')
-    }
+    // Validate config
+    validateConfig(config)
 
     // Merge with defaults
     this.config = {
@@ -58,7 +57,7 @@ export class StripeKit {
       timeout: this.config.timeout,
       appInfo: this.config.appInfo ?? {
         name: 'stripe-kit',
-        version: '0.0.1',
+        version: '0.1.0',
         url: 'https://github.com/plutaslab/stripe-kit',
       },
     })
